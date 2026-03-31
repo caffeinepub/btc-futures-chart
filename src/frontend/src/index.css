@@ -1,0 +1,78 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@font-face {
+  font-family: "General Sans";
+  src: url("/assets/fonts/GeneralSans-Variable.woff2") format("woff2");
+  font-weight: 200 700;
+  font-display: swap;
+}
+
+@layer base {
+  :root {
+    --radius: 0.25rem;
+    /* Dark trading theme tokens */
+    --background: 0.105 0.012 240;
+    --panel: 0.12 0.015 240;
+    --card: 0.13 0.018 240;
+    --gridline: 0.19 0.022 225;
+    --foreground: 0.93 0.006 215;
+    --muted-foreground: 0.58 0.015 225;
+    --accent: 0.79 0.178 86; /* Binance yellow */
+    --positive: 0.73 0.185 157; /* up green */
+    --negative: 0.6 0.22 18; /* down red */
+    --ma-yellow: 0.8 0.17 88;
+    --ma-blue: 0.53 0.18 260;
+    --ma-purple: 0.58 0.23 290;
+    /* shadcn compat */
+    --border: 0.19 0.022 225;
+    --input: 0.19 0.022 225;
+    --ring: 0.79 0.178 86;
+    --primary: 0.79 0.178 86;
+    --primary-foreground: 0.105 0.012 240;
+    --secondary: 0.13 0.018 240;
+    --secondary-foreground: 0.93 0.006 215;
+    --muted: 0.13 0.018 240;
+    --destructive: 0.6 0.22 18;
+    --destructive-foreground: 0.93 0.006 215;
+    --popover: 0.14 0.018 240;
+    --popover-foreground: 0.93 0.006 215;
+    --chart-1: 0.79 0.178 86;
+    --chart-2: 0.73 0.185 157;
+    --chart-3: 0.6 0.22 18;
+    --chart-4: 0.53 0.18 260;
+    --chart-5: 0.58 0.23 290;
+    --sidebar: 0.12 0.015 240;
+    --sidebar-foreground: 0.93 0.006 215;
+    --sidebar-primary: 0.79 0.178 86;
+    --sidebar-primary-foreground: 0.105 0.012 240;
+    --sidebar-accent: 0.13 0.018 240;
+    --sidebar-accent-foreground: 0.93 0.006 215;
+    --sidebar-border: 0.19 0.022 225;
+    --sidebar-ring: 0.79 0.178 86;
+  }
+
+  * {
+    @apply border-border;
+    box-sizing: border-box;
+  }
+
+  html {
+    color-scheme: dark;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+    font-family: "General Sans", ui-sans-serif, system-ui, sans-serif;
+    -webkit-font-smoothing: antialiased;
+    overflow: hidden;
+  }
+
+  #root {
+    height: 100dvh;
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+  }
+}
